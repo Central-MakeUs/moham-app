@@ -1,0 +1,46 @@
+# 비밀 값
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+!debug.keystore
+google-services.json
+GoogleService-Info.plist
+
+# 패키지, 빌드 결과
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+*.log
+
+# React Native / Expo
+.expo/
+.metro-health-check*
+*.jsbundle
+
+# Android
+.gradle/
+local.properties
+.cxx/
+*.apk
+*.aab
+
+# iOS
+Pods/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+
+# 에디터, OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
