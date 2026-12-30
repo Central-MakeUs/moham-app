@@ -44,3 +44,10 @@ xcuserdata/
 *.iml
 .DS_Store
 Thumbs.db
+
+# Expo 자동 생성
+expo-env.d.ts
+web-build/
+.kotlin/
+/ios
+/android

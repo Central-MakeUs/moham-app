@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+package-lock.json
+expo-env.d.ts
+
+# 문서는 팀이 직접 쓰는 형식을 유지 (Prettier 검사 제외)
+*.md
