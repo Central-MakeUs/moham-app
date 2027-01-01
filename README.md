@@ -4,7 +4,7 @@ CMC 20기 moham의 프론트 (React + TypeScript), iOS·안드로이드 레포
 
 ## 실행 방법
 
-필요한 것: Node.js 20 이상, 휴대폰에 Expo Go 앱
+필요한 것: Node.js 22.13 이상 또는 24.3 이상 (추천: 24 LTS), 휴대폰에 Expo Go 앱
 
 ```bash
 npm install          # 처음 한 번, 패키지 설치
