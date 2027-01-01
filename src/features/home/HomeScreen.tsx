@@ -1,5 +1,7 @@
 import { StyleSheet, Text, View } from 'react-native';
 
+import { colors, typography } from '@/lib/theme';
+
 export function HomeScreen() {
   return (
     <View style={styles.container}>
@@ -13,10 +15,10 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#fff',
+    backgroundColor: colors.bgDefault,
   },
   title: {
-    fontSize: 32,
-    fontWeight: '700',
+    ...typography.displayMedium,
+    color: colors.textPrimary,
   },
 });
